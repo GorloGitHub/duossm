@@ -33,6 +33,8 @@ Numerele le poți scrie cum vrei (`0722 123 456`); linkurile `tel:` și `wa.me` 
 
 **De verificat în politica de confidențialitate:** am propus păstrarea cererilor „cel mult 12 luni de la ultima discuție”. Schimbă perioada în `confidentialitate.html` dacă lucrați altfel.
 
+**Clienți afișați:** lista de nume e în `index.html`, în secțiunea „De ce Duo SSM” (`<ul class="clients-list">`). Pune doar firme care și-au dat acordul.
+
 ## 2. Formularul de contact (Formspree)
 
 1. Fă-ți cont gratuit pe [formspree.io](https://formspree.io) și creează un formular nou, cu emailul pe care vrei să primești cererile.
