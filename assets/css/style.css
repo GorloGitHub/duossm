@@ -114,7 +114,7 @@ a { color: var(--navy-2); }
 .ic-af { fill: var(--accent); }
 
 /* de ce */
-.figs { max-width: 760px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 24px; margin: 30px 0 36px; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; margin: 30px 0 36px; }
 .fig { border-left: 4px solid var(--accent); padding: 4px 0 4px 18px; }
 .fig b { display: block; font-size: clamp(32px, 4.4vw, 48px); font-weight: 800; line-height: 1.05; color: var(--navy); letter-spacing: -.02em; }
 .fig span { color: var(--mute); font-weight: 600; }
