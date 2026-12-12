@@ -1,0 +1,9 @@
+# Fișiere care NU se publică pe site
+.git
+.github
+.wrangler
+node_modules
+README.md
+vercel.json
+wrangler.jsonc
+.assetsignore
