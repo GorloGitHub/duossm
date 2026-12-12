@@ -11,7 +11,9 @@ assets/js/config.js      DATELE DE CONTACT (singurul loc de editat)
 assets/js/main.js        completează datele, formularul, datele structurate
 assets/img/              logo.svg, logo-alb.svg, favicon.svg, og-image.png, apple-touch-icon.png
 assets/fonts/            fontul Manrope, găzduit local (licență OFL)
-vercel.json, robots.txt, sitemap.xml
+vercel.json, robots.txt, sitemap.xml   configurare Vercel / SEO
+wrangler.jsonc, .assetsignore, _headers   configurare Cloudflare
+404.html                 pagina pentru linkuri greșite
 ```
 
 ## 1. Ce placeholdere ai de înlocuit
@@ -65,6 +67,16 @@ Logo-ul din pagină (header și footer) folosește aceleași variabile, deci se 
 5. Domeniul: în proiect, **Settings → Domains → Add**, scrie `duossm.ro` (și `www.duossm.ro`). Vercel îți arată înregistrările DNS de pus la registrarul domeniului.
 
 De acum, fiecare modificare urcată pe ramura `main` se publică automat.
+
+## 4b. Alternativ: deploy pe Cloudflare
+
+Repo-ul are deja `wrangler.jsonc`, deci merge direct și pe Cloudflare Workers:
+
+1. În Cloudflare: **Workers & Pages → Create → Import a repository**, alege `duossm`.
+2. Lasă **Build command** gol și **Deploy command** `npx wrangler deploy`.
+3. Fiecare modificare urcată pe `main` se publică automat.
+
+Fișierele care nu trebuie să apară pe site (README, configurări) sunt excluse în `.assetsignore`. Header-ele de securitate și cache sunt în `_headers`.
 
 ## 5. După publicare
 

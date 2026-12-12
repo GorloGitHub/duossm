@@ -1,0 +1,10 @@
+// Configurare Cloudflare Workers: servește site-ul static din rădăcina repo-ului.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "duossm",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
