@@ -91,7 +91,6 @@ a { color: var(--navy-2); }
 .nav a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; }
 .nav a:not(.btn):hover { color: var(--navy-2); text-decoration: underline; }
 .nav .btn { min-height: 44px; padding: 0 18px; font-size: 15px; }
-.nav .tel { font-weight: 800; }
 
 /* hero */
 .hero { background: var(--navy); color: #fff; position: relative; overflow: hidden; }
