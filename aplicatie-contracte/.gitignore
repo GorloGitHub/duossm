@@ -1,0 +1,6 @@
+# Date reale despre clienți și contracte: rămân doar pe calculatorul tău
+date/
+contracte/
+__pycache__/
+*.pyc
+~$*.docx

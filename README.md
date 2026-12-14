@@ -87,3 +87,8 @@ Fișierele care nu trebuie să apară pe site (README, configurări) sunt exclus
 ## Test local
 
 Deschide un terminal în folder și rulează `python3 -m http.server 8000`, apoi intră pe `http://localhost:8000`. (Căile încep cu `/`, deci deschiderea directă a fișierului din browser nu încarcă stilurile.)
+
+## Aplicația de contracte
+
+Folderul `aplicatie-contracte/` conține o aplicație separată (Python, pentru calculator) care face contractele cu clienții.
+Nu face parte din site și nu se publică (e trecută în `.assetsignore`). Instrucțiunile sunt în [`aplicatie-contracte/README.md`](aplicatie-contracte/README.md).
