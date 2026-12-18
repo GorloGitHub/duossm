@@ -7,9 +7,8 @@
 window.DUO = {
   telefon:   "0775 237 838",
   whatsapp:  "0775 237 838",
-  email:     "[EMAIL]",              // ex. "contact@duossm.ro"
-  adresa:    "[ADRESĂ]",             // ex. "Str. Exemplu nr. 1, Sector 1, București"
-  cui:       "[CUI]",                // ex. "RO12345678"
+  email:     "office@duossm.ro",
+  cui:       "28588955",
 
   // Formularul de contact: creează un formular gratuit pe https://formspree.io
   // și pune aici adresa primită, ex. "https://formspree.io/f/abcdwxyz".

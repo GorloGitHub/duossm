@@ -50,7 +50,7 @@
       telephone: isSet(C.telefon) ? "+" + intl(C.telefon) : C.telefon,
       email: C.email,
       taxID: C.cui,
-      address: { "@type": "PostalAddress", streetAddress: C.adresa, addressLocality: "București", addressCountry: "RO" },
+      address: { "@type": "PostalAddress", addressLocality: "București", addressCountry: "RO" },
       areaServed: [
         { "@type": "City", name: "București" },
         { "@type": "AdministrativeArea", name: "Județul Ilfov" }
