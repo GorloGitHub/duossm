@@ -24,9 +24,8 @@ Toate sunt în **`assets/js/config.js`**. Le schimbi o dată și apar peste tot 
 |---|---|---|
 | `telefon` | completat: 0775 237 838 | |
 | `whatsapp` | completat: 0775 237 838 | |
-| `[EMAIL]` | adresa de email | `contact@duossm.ro` |
-| `[ADRESĂ]` | adresa sediului | `Str. Exemplu nr. 1, Sector 1, București` |
-| `[CUI]` | codul fiscal | `RO12345678` |
+| `email` | completat: office@duossm.ro | |
+| `cui` | completat: 28588955 | |
 | `[FORMSPREE_ENDPOINT]` | adresa formularului Formspree (vezi mai jos) | `https://formspree.io/f/abcdwxyz` |
 
 Numerele le poți scrie cum vrei (`0722 123 456`); linkurile `tel:` și `wa.me` sunt făcute automat în format +40.
