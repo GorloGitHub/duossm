@@ -6,7 +6,7 @@
    ========================================================= */
 window.DUO = {
   telefon:   "0775 237 838",
-  whatsapp:  "[WHATSAPP]",           // numărul de WhatsApp, ex. "0722 123 456"
+  whatsapp:  "0775 237 838",
   email:     "[EMAIL]",              // ex. "contact@duossm.ro"
   adresa:    "[ADRESĂ]",             // ex. "Str. Exemplu nr. 1, Sector 1, București"
   cui:       "[CUI]",                // ex. "RO12345678"
