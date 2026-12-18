@@ -47,7 +47,7 @@
       logo: "https://duossm.ro/assets/img/logo.svg",
       image: "https://duossm.ro/assets/img/og-image.png",
       description: "Consultanță SSM și PSI pentru firme din București și Ilfov: evaluarea riscurilor, instruiri, documentație și sprijin la controalele ITM și ISU.",
-      telephone: C.telefon,
+      telephone: isSet(C.telefon) ? "+" + intl(C.telefon) : C.telefon,
       email: C.email,
       taxID: C.cui,
       address: { "@type": "PostalAddress", streetAddress: C.adresa, addressLocality: "București", addressCountry: "RO" },

@@ -22,8 +22,8 @@ Toate sunt în **`assets/js/config.js`**. Le schimbi o dată și apar peste tot 
 
 | Placeholder | Ce pui | Exemplu |
 |---|---|---|
-| `[TELEFON]` | numărul de telefon | `0722 123 456` |
-| `[WHATSAPP]` | numărul de WhatsApp | `0722 123 456` |
+| `telefon` | completat: 0775 237 838 | |
+| `whatsapp` | completat: 0775 237 838 | |
 | `[EMAIL]` | adresa de email | `contact@duossm.ro` |
 | `[ADRESĂ]` | adresa sediului | `Str. Exemplu nr. 1, Sector 1, București` |
 | `[CUI]` | codul fiscal | `RO12345678` |
