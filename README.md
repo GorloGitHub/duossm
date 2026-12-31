@@ -9,6 +9,7 @@ confidentialitate.html   politica de confidențialitate (GDPR)
 assets/css/style.css     stiluri și CULORILE brandului
 assets/js/config.js      DATELE DE CONTACT (singurul loc de editat)
 assets/js/main.js        completează datele, formularul, datele structurate
+src/worker.js            Worker Cloudflare: trimite formularul pe email prin Resend
 assets/img/              logo.svg, logo-alb.svg, favicon.svg, og-image.png, apple-touch-icon.png
 assets/fonts/            fontul Manrope, găzduit local (licență OFL)
 vercel.json, robots.txt, sitemap.xml   configurare Vercel / SEO
@@ -26,7 +27,6 @@ Toate sunt în **`assets/js/config.js`**. Le schimbi o dată și apar peste tot 
 | `whatsapp` | completat: 0775 237 838 | |
 | `email` | completat: office@duossm.ro | |
 | `cui` | completat: 28588955 | |
-| `[FORMSPREE_ENDPOINT]` | adresa formularului Formspree (vezi mai jos) | `https://formspree.io/f/abcdwxyz` |
 
 Numerele le poți scrie cum vrei (`0722 123 456`); linkurile `tel:` și `wa.me` sunt făcute automat în format +40.
 
@@ -36,13 +36,25 @@ Numerele le poți scrie cum vrei (`0722 123 456`); linkurile `tel:` și `wa.me` 
 
 **Clienți afișați:** lista de nume e în `index.html`, în secțiunea „De ce Duo SSM” (`<ul class="clients-list">`). Pune doar firme care și-au dat acordul.
 
-## 2. Formularul de contact (Formspree)
+## 2. Formularul de contact (Resend, prin Cloudflare)
 
-1. Fă-ți cont gratuit pe [formspree.io](https://formspree.io) și creează un formular nou, cu emailul pe care vrei să primești cererile.
-2. Copiază adresa formularului (`https://formspree.io/f/...`) în `config.js`, la `formspree`.
-3. Trimite un test de pe site și confirmă emailul cerut de Formspree.
+Formularul trimite datele la `/api/contact`, adică la Worker-ul din `src/worker.js`. Worker-ul trimite mesajul pe email la office@duossm.ro prin [Resend](https://resend.com), care e gratuit până la 3.000 de emailuri pe lună și 100 pe zi. Cheia API nu stă în cod: o pui tu ca secret în Cloudflare.
 
-Cât timp endpoint-ul e placeholder, butonul „Trimite cererea” deschide aplicația de email a vizitatorului cu mesajul gata completat, către adresa din `EMAIL`.
+**O singură dată, în Resend:**
+1. Fă-ți cont pe [resend.com](https://resend.com).
+2. **Domains → Add Domain**, scrie `duossm.ro`.
+3. Alege **Sign in to Cloudflare** (adaugă singur înregistrările DNS) sau adaugă-le manual în Cloudflare → DNS: un MX și un TXT pe numele `send` și un TXT pe `resend._domainkey`, cu Proxy pe **DNS only**. Nu activa **Receiving**: emailul tău office@duossm.ro rămâne exact cum e, pentru că înregistrările Resend sunt doar pe subdomenii.
+4. Așteaptă până domeniul apare **Verified**.
+5. **API Keys → Create API Key**, cu permisiunea **Sending access** și domeniul `duossm.ro`. Copiază cheia (începe cu `re_`).
+
+**O singură dată, în Cloudflare:**
+1. **Workers & Pages → duossm → Settings → Variables and Secrets → Add**.
+2. Type **Secret**, Name `RESEND_API_KEY`, Value: cheia copiată din Resend. **Save** (sau **Deploy**).
+3. Trimite un mesaj de test din formularul de pe site. Trebuie să ajungă în office@duossm.ro.
+
+Opțional, tot acolo: `MAIL_TO` dacă vrei ca cererile să ajungă la altă adresă, `MAIL_FROM` pentru alt expeditor (implicit `Formular Duo SSM <formular@duossm.ro>`).
+
+Dacă trimiterea nu merge (de exemplu, cheia lipsește), formularul deschide aplicația de email a vizitatorului, cu mesajul gata completat către office@duossm.ro. Ce s-a întâmplat vezi în Cloudflare, la **duossm → Observability → Logs**.
 
 ## 3. Culorile și logo-ul
 
