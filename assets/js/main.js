@@ -100,12 +100,12 @@
       say("Am deschis aplicația ta de email cu mesajul completat. Apasă Trimite de acolo.", "ok");
     };
 
-    if (!isSet(C.formspree)) { mailtoFallback(); return; }
+    if (!isSet(C.formular)) { mailtoFallback(); return; }
 
     var btn = form.querySelector("button[type=submit]");
     btn.disabled = true;
     say("Se trimite…");
-    fetch(C.formspree, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+    fetch(C.formular, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
         form.reset();

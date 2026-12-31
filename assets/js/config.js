@@ -10,8 +10,7 @@ window.DUO = {
   email:     "office@duossm.ro",
   cui:       "28588955",
 
-  // Formularul de contact: creează un formular gratuit pe https://formspree.io
-  // și pune aici adresa primită, ex. "https://formspree.io/f/abcdwxyz".
-  // Cât timp rămâne placeholder, formularul deschide un email gata completat.
-  formspree: "[FORMSPREE_ENDPOINT]"
+  // Formularul de contact trimite la Worker-ul Cloudflare (src/worker.js),
+  // care trimite mesajul pe email prin Resend. Nu e nevoie de schimbat.
+  formular:  "/api/contact"
 };
